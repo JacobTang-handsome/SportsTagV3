@@ -1,0 +1,13 @@
+set -e
+python3 layout.py
+clang++ -std=c++17 -O3 route.cpp -o /tmp/st3route
+/tmp/st3route <pads.txt >routes.txt
+python3 inspect_board.py
+python3 layout.py
+python3 rules.py
+python3 test.py
+python3 rules.py
+python3 court.py
+python3 schematic.py
+kicad-cli sch export netlist --format kicadxml -o net.xml Core.kicad_sch
+python3 compare.py net.xml

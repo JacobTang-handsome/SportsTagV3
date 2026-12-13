@@ -1,0 +1,27 @@
+ref,part,footprint,x_mm,y_mm,side
+U1,MDBT42Q-512KV2,RF_Module:Raytac_MDBT42Q,0,-3,F
+U2,LSM6DSV320XTR,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,8,0,F
+U3,W25Q64JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,0,-1.7,B
+U4,MCP73831T-2ACI/OT,Package_TO_SOT_SMD:SOT-23-5,7.6,4.25,B
+U5,TLV75530PDBVR,Package_TO_SOT_SMD:SOT-23-5,-7,3,B
+J1,USB4125-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,0,9.6,B
+C1,4.7u 10V,Capacitor_SMD:C_0603_1608Metric,-7.35,2.5,F
+C2,100n,Capacitor_SMD:C_0402_1005Metric,6.95,3.25,F
+C3,100n,Capacitor_SMD:C_0402_1005Metric,9.95,3.25,F
+C4,100n,Capacitor_SMD:C_0402_1005Metric,-6.3,-3.6,B
+C5,4.7u 10V,Capacitor_SMD:C_0603_1608Metric,7.2,6.95,B
+C6,4.7u 10V,Capacitor_SMD:C_0603_1608Metric,6.9,0.25,B
+C7,4.7u 10V,Capacitor_SMD:C_0603_1608Metric,-7,5.6,B
+C8,2.2u 10V,Capacitor_SMD:C_0603_1608Metric,-7,0.4,B
+R1,49.9k,Resistor_SMD:R_0402_1005Metric,7,1.65,B
+R2,5.1k,Resistor_SMD:R_0402_1005Metric,1.5,8,F
+R3,5.1k,Resistor_SMD:R_0402_1005Metric,-1.5,8,F
+R4,47k,Resistor_SMD:R_0402_1005Metric,10.1,-2.5,F
+R5,47k,Resistor_SMD:R_0402_1005Metric,6.3,-3.7,B
+TP1,BAT,TestPoint:TestPoint_Pad_D1.5mm,-9.6,4.8,F
+TP2,GND,TestPoint:TestPoint_Pad_D1.5mm,-7,5.35,F
+TP3,SWDIO,TestPoint:TestPoint_Pad_D1.0mm,6.85,-6.25,F
+TP4,SWCLK,TestPoint:TestPoint_Pad_D1.0mm,9.15,-6.25,F
+TP5,RESET,TestPoint:TestPoint_Pad_D1.0mm,8.9,-4.05,F
+TP6,VDD,TestPoint:TestPoint_Pad_D1.0mm,6.7,-2.9,F
+TP7,GND,TestPoint:TestPoint_Pad_D1.0mm,-9,-2,F
