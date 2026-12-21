@@ -1,0 +1,3 @@
+Designator,Manufacturer,MPN,LCSC Part #,Description,Qty per board,Net qty for 2 excluding attrition,LCSC URL,Alternate listing
+U1,Raytac,MDBT42Q-512KV2,C2828282,nRF52832 chip antenna 10x16mm 41-SMD,1,2,https://item.szlcsc.com/2976051.html,https://www.digikey.com/en/products/detail/raytac/MDBT42Q-512KV2/13677592
+U2,STMicroelectronics,LSM6DSV320XTR,C26633007,LGA-14 2.5x3mm high-g IMU,1,2,https://item.szlcsc.com/28371896.html,
