@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+ (lib (name "ST31")(type "KiCad")(uri "${KIPRJMOD}/ST31.pretty")(options "")(descr "Raytac module without optional lands 40 and 41")))
