@@ -1,0 +1,5 @@
+Core-B_Cu.gbl pour overlap [cap, notch] [False, True] -> [False, False]
+Core-F_Cu.gtl pour overlap [cap, notch] [False, False] -> [False, False]
+Core-In1_Cu.g1 pour overlap [cap, notch] [False, True] -> [False, False]
+Core-In2_Cu.g2 pour overlap [cap, notch] [False, True] -> [False, False]
+19 placements x 5 = 95. All 13 Gerber package files present. Single-board RFQ only.
