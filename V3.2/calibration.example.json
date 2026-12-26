@@ -1,0 +1,26 @@
+{
+  "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "offset_mm": [
+    8,
+    0,
+    0
+  ],
+  "bias_dps": [
+    0,
+    0,
+    0
+  ],
+  "nominal_hz": 480,
+  "allow_nominal": false,
+  "description": "Synthetic example only. Use measured target-to-sensor vector and actual sensor-to-target rotation."
+}
