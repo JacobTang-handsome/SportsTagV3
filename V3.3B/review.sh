@@ -21,7 +21,7 @@ b.BuildConnectivity()
 k.ZONE_FILLER(b).Fill(b.Zones())
 k.SaveBoard(p,b)
 PY
-kicad-cli pcb drc --all-track-errors --exit-code-violations -o check.rpt Core.kicad_pcb
+kicad-cli pcb drc --schematic-parity --all-track-errors --exit-code-violations -o check.rpt Core.kicad_pcb
 kicad-cli sch erc --exit-code-violations -o erc.rpt Core.kicad_sch
 kicad-cli sch export netlist --format kicadxml -o net.xml Core.kicad_sch
 python3 compare.py net.xml

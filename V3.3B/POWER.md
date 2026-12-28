@@ -4,7 +4,7 @@
 
 ## 候选电池
 
-[LiPol LP401313 原厂图纸 FD_5487_10](https://www.lipobattery.us/wp-content/uploads/2022/04/LP401313-42mAh-with-JST-SHR-03V-S-B.pdf) 给出 42 mAh、3.7 V 单节、4.20 V ±50 mV、PCM、10 kΩ ±1% B3435、标准充电 8.4 mA、最大充电 21 mA、最大放电 42 mA、充电 +10 至 +45°C。网页与图纸在长度、重量和线长上不一致，按签样图纸冻结。按最大 15 × 13.5 × 4.3 mm 设计，长边沿 X，出线朝左。电芯中心在物理板坐标 (0,−3.35) mm。原配 JST SHR-03V-S-B 无板端配对座，应向厂商询相同保护及 NTC 的三线定长尾线版本，核对极性、绝缘、线序、应变释放和温度曲线。禁止带电剪剥、按线色猜接或把接头压在电芯下。TP1 正、TP2 负、TP8 NTC 对负极。
+[LiPol LP401313 原厂图纸 FD_5487_10](https://www.lipobattery.us/wp-content/uploads/2022/04/LP401313-42mAh-with-JST-SHR-03V-S-B.pdf) 给出 42 mAh、3.7 V 单节、4.20 V ±50 mV、PCM、10 kΩ ±1% B3435、标准充电 8.4 mA、最大充电 21 mA、最大放电 42 mA、充电 +10 至 +45°C。网页与图纸在长度、重量和线长上不一致，按签样图纸冻结。按最大 15 × 13.5 × 4.3 mm 设计，长边沿 X，出线朝左。基线电芯中心在物理板坐标 (0,−3.35) mm。B1 无电试装模型改为 (0,−3.75) mm，详见 review/。原配 JST SHR-03V-S-B 无板端配对座，应向厂商询相同保护及 NTC 的三线定长尾线版本，核对极性、绝缘、线序、应变释放和温度曲线。禁止带电剪剥、按线色猜接或把接头压在电芯下。TP1 正、TP2 负、TP8 NTC 对负极。
 
 尺寸计算只含电芯最大外形及名义结构。托盘半径余量 0.77 mm，电芯至盖 1.10 mm，U1 名义顶部至托盘 1.10 mm，电芯至天线缺口投影 0.70 mm。尚需扣除焊料、胶层、膨胀、引线弯曲、外壳及贴装公差。需实测带电池装壳和金属棒尾 RF，不宣称防水。
 
@@ -20,6 +20,6 @@
 
 ## 封装与钢网
 
-[TI BQ25185 Rev B](https://www.ti.com/lit/ds/symlink/bq25185.pdf) 的 DLH0010A 第 30–31 页，10 个信号焊盘 0.50 × 0.20 mm，节距 0.40 mm、列距 2.10 mm，EP 0.90 × 1.50 mm 接地，钢网中心窗 0.85 × 1.38 mm，矩形比约 86.9%，图纸约 88%。A 版背面铜和钢网 Gerber 的孔径宏及 11 个位置已人工对照，B 版保留此焊盘设计。复跑 postfill.py 检查新输出。新 Q1 必须核对 [AOS 图纸](https://www.aosmd.com/res/datasheets/AO3400A.pdf) 和 G/S/D 旋向。要求工厂审核 U2、U4、Q1 朝向、阻焊、钢网厚度及脱模，首件检查隐藏焊点。
+[TI BQ25185 Rev B](https://www.ti.com/lit/ds/symlink/bq25185.pdf) 的 DLH0010A 第 30–31 页，10 个信号焊盘 0.50 × 0.20 mm，节距 0.40 mm、列距 2.10 mm，EP 0.90 × 1.50 mm 接地，钢网中心窗 0.85 × 1.38 mm，矩形比约 86.9%，图纸约 88%。A 版背面铜和钢网 Gerber 的孔径宏及 11 个位置已人工对照，B 版保留此焊盘设计。B 版已用 postfill.py 核查新输出，尺寸与位置检查通过。新 Q1 必须核对 [AOS 图纸](https://www.aosmd.com/res/datasheets/AO3400A.pdf) 和 G/S/D 旋向。要求工厂审核 U2、U4、Q1 朝向、阻焊、钢网厚度及脱模，首件检查隐藏焊点。
 
 [Raytac 射频要求](https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf#page=10) · [ST MEMS PCB 指南](https://www.st.com/resource/en/technical_note/tn1383-pcb-design-guidelines-for-mems-sensors-stmicroelectronics.pdf)。U2 与 U1 分处两面且投影重叠。避免背胶或夹持力跨越敏感区，验证发热、回流、紧固和充电前后零偏。

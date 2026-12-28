@@ -2,6 +2,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <string.h>
+#include "trigger.h"
 #include "nrf.h"
 #include "nrf_sdm.h"
 #include "ble.h"
@@ -87,7 +88,7 @@ static void sample(void){
  Frame *r=&ring[head];reg(0x22,-1,(uint8_t*)r->raw,12);reg(0x34,-1,(uint8_t*)&r->raw[6],6);
  head=(head+1)%FRAMES;if(seen<PRE)seen++;
  if(post){if(--post==0)save();return;}
- for(int i=0;i<3;i++)if(seen==PRE&&(r->raw[i]>3500||r->raw[i]<-3500))post=FRAMES-PRE;
+ if(seen==PRE&&motion_trigger(r->raw))post=FRAMES-PRE;
 }
 static void radio(void){
  nrf_clock_lf_cfg_t lf={.source=NRF_CLOCK_LF_SRC_RC,.rc_ctiv=16,.rc_temp_ctiv=2,.accuracy=NRF_CLOCK_LF_ACCURACY_500_PPM};

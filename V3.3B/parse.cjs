@@ -26,7 +26,9 @@ function extract(pcb,sch){
    const pins=all(def,'symbol').flatMap(s=>all(s,'pin'))
    for(let p of all(f,'pad')){
      const i=p[1];if(!i)continue
-     const n=get(p,'net')?.[1]||'-',at=get(p,'at'),z=p[2]==='thru_hole'?2:+(get(f,'layer')[1]==='B.Cu')
+     const raw=get(p,'net')?.[1]||'-'
+     const n=raw.startsWith('unconnected-')&&get(p,'pintype')?.[1]?.endsWith('+no_connect')?'-':raw
+     const at=get(p,'at'),z=p[2]==='thru_hole'?2:+(get(f,'layer')[1]==='B.Cu')
      const pin=pins.find(o=>get(o,'number')[1]===i)
      const px=+get(sym,'at')[1]+ +get(pin,'at')[1],py=+get(sym,'at')[2]-get(pin,'at')[2]
      const matched=(n==='-'?no:labels).filter(o=>Math.abs(get(o,'at')[1]-px)<1e-5&&Math.abs(get(o,'at')[2]-py)<1e-5)
