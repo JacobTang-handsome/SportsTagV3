@@ -1,0 +1,26 @@
+{
+  "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "offset_mm": [
+    0,
+    0,
+    0
+  ],
+  "bias_dps": [
+    0,
+    0,
+    0
+  ],
+  "nominal_hz": 480,
+  "allow_nominal": false,
+  "description": "Synthetic test only. Run align.cjs before use. Not a mounting matrix for a bottom-side package."
+}

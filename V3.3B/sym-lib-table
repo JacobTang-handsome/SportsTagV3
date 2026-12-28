@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+ (lib (name "ST32")(type "KiCad")(uri "${KIPRJMOD}/ST32.kicad_sym")(options "")(descr "SportTag EVT passives and pin maps")))

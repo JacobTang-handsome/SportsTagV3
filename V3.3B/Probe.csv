@@ -1,0 +1,10 @@
+Ref,Net,Top X right mm,Top Y antenna mm,Pad diameter mm
+TP1,BAT,-9.6,-4.8,1.5
+TP2,GND,-7,-5.35,1.5
+TP3,SWDIO,6.85,6.25,1
+TP4,SWCLK,9.15,6.25,1
+TP5,RESET,8.9,4.05,1
+TP6,VDD,6.7,2.9,1
+TP7,GND,-9,2,1
+TP8,TS,-6.45,-8.1,1.5
+TP9,SYS,6.2,-6.95,1

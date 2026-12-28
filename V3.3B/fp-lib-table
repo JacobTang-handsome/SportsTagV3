@@ -1,0 +1,4 @@
+(fp_lib_table (version 7)
+ (lib (name "ST31")(type "KiCad")(uri "${KIPRJMOD}/ST31.pretty")(options "")(descr "Raytac module without optional lands 40 and 41"))
+ (lib (name "ST32")(type "KiCad")(uri "${KIPRJMOD}/ST32.pretty")(options "")(descr "TI WSON and X1SON land patterns"))
+ (lib (name "ST33")(type "KiCad")(uri "${KIPRJMOD}/ST33.pretty")(options "")(descr "Charge inhibit gate")))
