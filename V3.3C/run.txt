@@ -1,0 +1,44 @@
+HOST ONLY | 2026-12-29 | SportTag C
+PASS 3 static + 100 overlapping capture/write cycles, wrap, missing/duplicate/unknown, overflow, backlog, interrupted commit
+PASS C -> packets -> Python CRC/time validation -> CSV -> Node calibration and compensation
+   text	   data	    bss	    dec	    hex	filename
+   5144	     24	  49640	  54808	   d618	build/v33c.elf
+build/v33c.elf  :
+section            size        addr
+.text              5144      155648
+.data                24   536884736
+.bss              35536   536884760
+.heap             14104   536920296
+.comment            121           0
+ 5 C  22897 ohm   measured TS 810.5..931.1 mV
+10 C  18410 ohm   measured TS 651.2..749.0 mV
+12 C  16909 ohm   measured TS 597.8..688.1 mV
+15 C  14916 ohm   measured TS 526.8..607.4 mV
+20 C  12171 ohm   measured TS 429.0..496.5 mV
+25 C  10000 ohm   measured TS 351.4..408.9 mV
+30 C   8269 ohm   measured TS 288.2..340.5 mV
+35 C   6881 ohm   measured TS 237.7..285.5 mV
+40 C   5759 ohm   measured TS 196.9..241.0 mV
+43 C   5189 ohm   measured TS 176.3..218.4 mV
+45 C   4847 ohm   measured TS 163.9..204.8 mV
+50 C   4101 ohm   measured TS 136.9..175.1 mV
+PASS assumed corners vs 245..530 mV hold window. No real charging authorized.
+PASS 8 solids, 28 final pairs, 183 sampled insertion poses, undocked cable gauge
+receiver [40.1   39.815 17.15 ] 163284 0db5bba045
+cup [30.4  30.4  15.35] 124084 3f49cd94e3
+board [25.4 25.7  6.5] 53984 6e07db7b49
+tray [26.61 26.7   9.1 ] 111484 4e3acbedbc
+pack [15.  13.5  4.3] 684 a700bdd892
+lid [40.1   39.815  2.2  ] 76084 a197529029
+keeper [12.  44.   2.4] 2684 e19fa4cacf
+a5815c0bb61dd07dc215842509766285cf396b112e83da7fedfbc328f05c79f9  SportTag-C-fit.zip
+PASS PCB pad geometry, routes, symbol links and schematic labels
+PASS rigid-body correction and validity guards
+{
+  angles: 72,
+  maxAccelerationErrorG: 0.00030812962598569804,
+  maxGyroErrorDps: 0.10438838034130755
+}
+charger-only nominal cold/hot C 1.7357094911499757 59.51163996970757
+ISET-only mA bounds 14.10891089108911 15.909090909090908
+Simulated permit screening passed. Not an MCU driver.
