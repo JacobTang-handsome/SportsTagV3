@@ -1,0 +1,18 @@
+ref,part,pin1,pin2,pin3,pin4,pin5,pin6,pin7,pin8,thermal_pad
+U6,TLV7042DSGR,OK,LO,S,GND,HI,S,OK,SYS,GND
+U7,Nexperia 74LVC1G74GT,ARM,SYS,NC,GND,PERMIT,OK,SYS,SYS,
+U8,TLV803EA30DBZR,GND,OK,SYS,,,,,,
+Q2,AO3400A,PERMIT,GND,GUARD_RET,,,,,,
+R12,10k 0.1%,SYS,S,,,,,,,
+R13,10k 0.1%,SYS,LO,,,,,,,
+R14,6.34k 0.1%,LO,GND,,,,,,,
+R15,10k 0.1%,SYS,HI,,,,,,,
+R16,18.2k 0.1%,HI,GND,,,,,,,
+R17,10k,SYS,OK,,,,,,,
+R18,100k,ARM,GND,,,,,,,
+R19,100k,PERMIT,GND,,,,,,,
+C11,100n 10V,SYS,GND,,,,,,,
+C12,100n 10V,SYS,GND,,,,,,,
+C13,100n 10V,SYS,GND,,,,,,,
+TP11,NTC2,S,,,,,,,,
+TP12,ARM_TEST,ARM,,,,,,,,
